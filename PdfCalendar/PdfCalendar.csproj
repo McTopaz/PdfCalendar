@@ -85,6 +85,8 @@
     <None Include="packages.config" />
   </ItemGroup>
   <ItemGroup>
+    <Content Include="Images\PinkStar.png" />
+    <Content Include="Images\RedStar.png" />
     <Content Include="Images\WitchHat.png" />
     <None Include="Images\Teddy.png" />
     <None Include="Images\Translate.png" />
