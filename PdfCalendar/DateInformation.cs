@@ -125,6 +125,10 @@ namespace PdfCalendar
             {
                 return (Images.SilverStar, 11, 11);
             }
+            else if ((years % 13) == 0)
+            { 
+                return (Images.PinkStar, 11, 11);
+            }
             return (Images.Ballons, 16, 16);
         }
 
