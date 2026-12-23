@@ -34,6 +34,7 @@ namespace PdfCalendar.Handlers
 
         private IEnumerable<(DateTime Date, string Text, Bitmap Image, float Widgh, float Height)> SetupSpecificHolidays()
         {
+            var twelfthNight = new DateTime(Year, 1, 5); // Trettondagsafton
             var easter = CommonHolidays.First(h => h.LocalName == "Påskdagen").Date.AddDays(-1);
             var maundyThursday = easter.AddDays(-2); // Skärtorsdag
             var firstMay = new DateTime(Year, 5, 1);
@@ -46,6 +47,7 @@ namespace PdfCalendar.Handlers
             var advent = CalculateAdvent();
 
             var list = new List<(DateTime, string, Bitmap, float, float)>();
+            list.Add((twelfthNight, "Trettondagsafton", Images.Snow, 16, 16));
             list.Add((maundyThursday, "Skärtorsdag", Images.WitchHat, 16, 16));
             list.Add((easter, "Påskafton", Images.EasterEgg, 13, 13));
             list.Add((firstMay, "Första maj", Images.FirstMay, 14, 14));
